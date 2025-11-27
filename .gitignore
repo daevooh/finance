@@ -1,0 +1,25 @@
+# --- Python & Virtual Environments ---
+# Your specific environment folder
+budenv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# --- The Database (CRITICAL) ---
+# Never upload your financial records to the internet
+finance.db
+*.sqlite3
+finance_v2.db
+
+# --- Streamlit Specifics ---
+# If you add passwords/secrets later, they live here
+.streamlit/secrets.toml
+
+# --- Operating System Junk ---
+.DS_Store
+Thumbs.db
+
+# --- IDE Settings ---
+.vscode/
+.idea/
